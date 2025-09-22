@@ -1,0 +1,183 @@
+body {
+  font-family: Arial, sans-serif;
+  background: white;
+  color: black;
+  padding: 20px;
+  margin: 0;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.container {
+  padding: 16px;
+  border-radius: 12px;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.muted {
+  font-size: 12px;
+  color: #555;
+  margin: 8px 0;
+}
+
+.progress {
+  margin: 16px 0;
+  position: relative;
+  height: 24px; /* Increased height for visibility */
+  background: #e0e0e0; /* Neutral background for container */
+  border-radius: 12px; /* Rounded edges */
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+#progressBar {
+  height: 100%;
+  background: #4CAF50; /* Green color */
+  width: 0;
+  transition: width 0.3s ease;
+  border-radius: 12px; /* Match container */
+}
+
+/* Removed #progressText styles */
+
+.card {
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: #f0f0f0;
+  cursor: pointer;
+}
+
+.card-header h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.chev {
+  font-size: 14px;
+}
+
+.card.open .chev {
+  transform: rotate(90deg);
+}
+
+.card-body {
+  display: none;
+  padding: 12px;
+}
+
+.card.open .card-body {
+  display: block;
+}
+
+.step {
+  margin-bottom: 12px;
+}
+
+.step label {
+  font-weight: bold;
+}
+
+.meta {
+  font-size: 14px;
+  color: #555;
+  margin: 4px 0;
+}
+
+.res {
+  margin-top: 4px;
+}
+
+.res a {
+  display: block;
+  color: #4CAF50;
+  text-decoration: none;
+  margin: 4px 0;
+}
+
+.res a:hover {
+  text-decoration: underline;
+}
+
+#regenBtn {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+#toast {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+#regenSpin {
+  margin-left: 8px;
+  font-size: 14px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+  .container {
+    padding: 10px;
+  }
+  .progress {
+    height: 20px; /* Slightly smaller on mobile */
+  }
+}
+
+/* Dark theme support */
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #1a1a1a;
+    color: #e0e0e0;
+  }
+  .progress {
+    background: #333;
+  }
+  .card {
+    border-color: #444;
+  }
+  .card-header {
+    background: #2a2a2a;
+  }
+  .muted {
+    color: #aaa;
+  }
+  .meta {
+    color: #aaa;
+  }
+  .res a {
+    color: #66BB6A; /* Lighter green for dark mode */
+  }
+  #regenBtn {
+    background: #66BB6A;
+  }
+}

@@ -1,0 +1,205 @@
+body {
+  width: 320px;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+  background: white;
+  color: black;
+  border-radius: 12px;
+}
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+.tab {
+  flex: 1;
+  padding: 8px;
+  background: #f0f0f0;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 8px;
+}
+.tab.active {
+  background: black;
+  color: white;
+}
+/* Sections */
+.section {
+  display: none;
+}
+.section.active {
+  display: block;
+}
+/* Inputs and Buttons */
+input[type="text"], input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 12px;
+}
+button {
+  background: black;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#toggleKeywordListBtn {
+  background: #4CAF50;
+  margin-top: 8px;
+}
+/* Mobile Note */
+#mobileNote {
+  font-size: 12px;
+  color: #555;
+  margin: 8px 0;
+}
+#mobileNote a {
+  color: #4CAF50;
+  text-decoration: underline;
+}
+/* Keyword Container */
+#keywordContainer.hidden {
+  display: none;
+}
+#keywordContainer h3 {
+  margin: 8px 0 4px 0;
+  font-size: 16px;
+}
+/* Keyword List */
+#keywordList {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+}
+#keywordList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 8px;
+  margin-bottom: 4px;
+  background: #f0f0f0;
+  border-radius: 4px;
+}
+.keyword-btn {
+  background: #ff4444;
+  color: white;
+  padding: 4px 8px;
+  margin-left: 8px;
+  width: auto;
+  font-size: 12px;
+}
+.keyword-btn[data-index] + .keyword-btn {
+  background: #4CAF50;
+}
+/* Preset timer buttons */
+.presets {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+.preset {
+  flex: 1;
+  padding: 6px;
+  background-color: #f0f0f0;
+  color: black;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+/* Timer Ring Display */
+.timerBox {
+  position: relative;
+  margin: 16px auto;
+  width: 132px;
+  height: 132px;
+}
+.ring {
+  transform: rotate(-90deg);
+  transform-origin: center;
+}
+.ring circle {
+  fill: none;
+  stroke: #eee;
+  stroke-width: 6;
+}
+#progressRing {
+  stroke: green;
+  stroke-width: 6;
+  stroke-linecap: round;
+  fill: none;
+  transition: stroke-dashoffset 0.5s linear;
+  stroke-dasharray: 377;  /* Add this line */
+}
+#timerDisplay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 132px;
+  height: 132px;
+  text-align: center;
+  line-height: 132px;
+  font-size: 20px;
+  font-weight: bold;
+}
+/* Motivation message */
+#motivation {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #333;
+}
+/* Trial/License Section */
+#trialSection {
+  margin-top: 20px;
+  padding-top: 12px;
+  border-top: 1px solid #ccc;
+}
+#trialMessage {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #4CAF50;
+}
+#licenseInput.hidden {
+  display: none;
+}
+#licenseInput h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+#licenseStatus {
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 8px;
+}
+#getLicenseBtn {
+  background: #4CAF50;
+  margin-top: 8px;
+}
+/* Add spacing between labels and fields */
+#linkSection label {
+  margin-bottom: 10px;
+}
+/* Learn Section */
+#learnSection {
+  margin-top: 16px;
+}
+#learnSection h2 {
+  font-size: 16px;
+  margin: 8px 0 4px 0;
+}
+#learnSection .muted {
+  font-size: 12px;
+  color: #555;
+  margin: 8px 0;
+}
+#learnSection button {
+  background: #4CAF50;
+}

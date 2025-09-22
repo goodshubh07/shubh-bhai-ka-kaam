@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="tabs">
+    <button id="linkTab" class="tab active">Redirect Link</button>
+    <button id="timerTab" class="tab">Deep Focus Session</button>
+  </div>
+
+  <div id="linkSection" class="section active">
+    <h3> Save your To-Do list link </h3>
+    <input type="text" id="redirectUrl" placeholder="https://notion.so/your-to-do">
+    <button id="saveBtn">UPDATE</button>
+    <div id="status"></div>
+  
+    <h3>Add Custom Blocked Keywords</h3>
+    <input type="text" id="keywordInput" placeholder="e.g., Facebook">
+    <button id="addKeywordBtn">ADD KEYWORD</button>
+    <div id="keywordStatus"></div>
+    <button id="toggleKeywordListBtn">Manage Keywords</button>
+    <div id="keywordContainer" class="hidden">
+      <h3>Blocked Keywords</h3>
+      <ul id="keywordList"></ul>
+    </div>
+
+    <!-- Learn feature -->
+    <div id="learnSection">
+      <h2>Learn</h2>
+      <form id="learnForm">
+        <input type="text" id="learnTopic" placeholder="What do you want to learn?">
+        <button type="submit">Generate</button>
+      </form>
+      <p class="muted">Tip: Try Python, UI/UX, French, Data Science etc.</p>
+    </div>
+  </div>
+
+  <div id="timerSection" class="section">
+    <div class="presets"> 
+      <button class="preset" data-min="25">Pomodoro (25m)</button>
+      <button class="preset" data-min="45">Long Focus (45m)</button>
+    </div>
+    <input type="number" id="customMin" min="1" placeholder="Custom minutes (e.g., 30)">
+    <button id="startFocusBtn">LET'S WORK</button>
+    <div class="timerBox">
+      <svg class="ring" width="132" height="132">
+        <circle cx="66" cy="66" r="60"></circle>
+        <circle id="progressRing" cx="66" cy="66" r="60" stroke-dasharray="377" stroke-dashoffset="377"></circle>
+      </svg>
+      <div id="timerDisplay">00:00</div>
+    </div>
+    <div id="motivation">Progress over perfection!</div>
+  </div>
+
+  <div id="trialSection">
+    <span id="trialMessage">Trial Active (24 hours)</span>
+    <div id="licenseInput" class="hidden">
+      <h3>Enter License Key</h3>
+      <div id="licenseStatus"></div>
+      <input type="text" id="licenseKey" placeholder="Your license key">
+      <button id="submitKey">Submit</button>
+      <button id="getLicenseBtn">Get License ($1/month)</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
